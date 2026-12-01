@@ -17,7 +17,7 @@
   "minimumReleaseAgeBehaviour": "timestamp-optional",
   "osvVulnerabilityAlerts": true,
   "platformAutomerge": false,
-  "automergeStrategy": "squash",
+  "automergeStrategy": "merge-commit",
   "postUpdateOptions": [
     "gomodTidy",
     "gomodUpdateImportPaths"
